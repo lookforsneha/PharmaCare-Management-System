@@ -1,0 +1,106 @@
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Background Styling */
+/* Background Image */
+body {
+    background: url('images/bgimage.jpg') no-repeat center center fixed;
+    background-size: cover;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Login Form Container */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Login Form Styling */
+.login-form {
+    background: rgba(255, 255, 255, 0.85); /* Light white transparent */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    width: 400px;
+}
+
+/* Title */
+.title {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Input Fields */
+.form-control {
+    width: 100%;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    padding: 12px;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+/* Show Password Checkbox */
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 8px;
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* Login Button */
+.btn-primary {
+    background-color: #005f7f;
+    border: none;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 14px;
+    border-radius: 6px;
+    transition: 0.3s;
+    width: 100%;
+    cursor: pointer;
+}
+
+/* Button Hover Effect */
+.btn-primary:hover {
+    background-color: #004a63;
+    transform: scale(1.02);
+}
+
+/* Links */
+.links {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #555;
+}
+
+.links a {
+    text-decoration: none;
+    color: #007ba7;
+    font-weight: bold;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}
+.forgot-container {
+    text-align: center;
+    width: 100%;
+}

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Profile</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500&family=Lora&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="editprofile.css">
+    <style>
+      body {
+    font-family: 'Poppins', sans-serif;
+    background: url('images/bgimage.jpg') no-repeat center center fixed;
+    background-size: cover; /* Makes sure the image covers the entire screen */
+    background-attachment: fixed; /* Ensures the background is fixed while scrolling */
+    color: #495057;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent background */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    text-align: center;
+    font-size: 24px;
+    color: #333;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin: 10px 0 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+input[type="text"],
+input[type="email"] {
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    margin-bottom: 20px; /* Adds space between input fields */
+}
+
+button {
+    padding: 12px;
+    font-size: 16px;
+    background-color: #198754; /* Mint Green color */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #17a974; /* Slightly darker mint green on hover */
+}
+
+a.back-btn {
+    text-align: center;
+    display: block;
+    margin-top: 20px;
+    font-size: 16px;
+    text-decoration: none;
+    color: #198754; /* Mint Green color */
+}
+
+a.back-btn:hover {
+    text-decoration: underline;
+}
+      
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Edit Profile</h2>
+
+        <!-- Display Alert Message -->
+        <div id="alert-box" class="alert" style="display: none;"></div>
+
+        <form action="EditProfileServlet" method="get">
+            <label>Full Name:</label>
+            <input type="text" name="fullname" required>
+
+            <label>Email:</label>
+            <input type="email" name="email" required>
+
+            <label>Phone:</label>
+            <input type="text" name="phone" required>
+
+            <button type="submit">Update Profile</button>
+        </form>
+
+        <a href="user.html" class="back-btn">Back to Dashboard</a>
+    </div>
+
+    <!-- Alert Box using URL Parameters -->
+    <script type="text/javascript">
+        // Get URL parameters
+        const urlParams = new URLSearchParams(window.location.search);
+        const message = urlParams.get('message');
+        const status = urlParams.get('status');
+
+        // If message exists, display an alert
+        const alertBox = document.getElementById('alert-box');
+        if (message) {
+            alertBox.innerHTML = message;
+            alertBox.style.display = 'block';
+            if (status === 'success') {
+                alertBox.classList.add('success');
+            } else {
+                alertBox.classList.remove('success');
+            }
+        }
+    </script>
+</body>
+</html>

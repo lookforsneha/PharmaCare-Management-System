@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            margin-top: 30px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+        .btn {
+            padding: 5px 10px;
+            text-decoration: none;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2 class="text-center text-primary">Your Cart</h2>
+
+        <table id="cartTable">
+            <thead>
+                <tr>
+                    <th>Medicine Name</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                    <th>Total</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Cart items will be inserted here dynamically -->
+            </tbody>
+        </table>
+
+        <h4 class="text-end mt-3">Total Price: ₹<span id="totalPrice">0.00</span></h4>
+
+        <div class="text-center mt-3">
+            <a href="CartServlet" class="btn btn-success">Refresh Cart</a>
+            <a href="CheckoutServlet" class="btn btn-primary">Proceed to Checkout</a>
+            <a href="user.html" class="btn btn-secondary">Continue Shopping</a>
+        </div>
+    </div>
+
+</body>
+</html>

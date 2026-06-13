@@ -1,0 +1,102 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background-color: #f8f9fa;
+    padding: 15px 0;
+}
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header h2 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #198754;
+}
+header input {
+    border: 1px solid #ced4da;
+    padding: 5px;
+    border-radius: 5px;
+}
+header button {
+    background-color: #198754;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+header a {
+    text-decoration: none;
+    color: #333;
+    margin: 0 5px;
+    font-size: 16px;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #198754;
+    padding: 10px 0;
+}
+.nav .nav-link {
+    color: white !important;
+    font-size: 16px;
+    padding: 10px 15px;
+}
+.nav .nav-link:hover {
+    background-color: #145c32;
+    border-radius: 5px;
+}
+
+/* Main Section */
+section.container {
+    margin-top: 20px;
+}
+.col-md-8 h1 {
+    font-size: 28px;
+    font-weight: bold;
+    color: #198754;
+}
+.col-md-8 p {
+    font-size: 16px;
+    color: #555;
+}
+.col-md-8 button {
+    background-color: #198754;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+.col-md-8 button:hover {
+    background-color: #145c32;
+}
+
+/* Image */
+.col-md-4 img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Footer */
+footer {
+    background-color: #f8f9fa;
+    padding: 15px 0;
+    text-align: center;
+    margin-top: 20px;
+}
+footer p {
+    font-size: 14px;
+    color: #777;
+}

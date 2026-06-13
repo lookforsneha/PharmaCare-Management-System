@@ -1,0 +1,12 @@
+body {
+    background: url("images/bgimage.jpg") no-repeat center center fixed;
+    background-size: cover;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    background: none;
+}
+h2.text-success {
+    color: black !important;
+}

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PharmaCare - User Dashboard</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        .navbar {
+            background-color: #008080;
+        }
+        .navbar-brand, .nav-link {
+            color: white !important;
+        }
+        .dropdown-menu {
+            background-color: #f8f9fa;
+        }
+        .hero-section {
+            text-align: center;
+            padding: 50px 20px;
+            background: linear-gradient(to right, #00b4db, #0083b0);
+            color: white;
+        }
+        .feature-section {
+            text-align: center;
+            padding: 40px 20px;
+        }
+        header {
+            background-color: #f8f9fa;
+            padding: 15px 0;
+        }
+        .search-box {
+            width: 50%;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="p-3">
+        <div class="container d-flex justify-content-between align-items-center">
+            <h2 class="text-success">PharmaCare</h2>
+           <form action="SearchServlet" method="GET" class="d-flex">
+    		<input type="text" name="query" placeholder="Search" class="form-control d-inline search-box" required>
+    		<button type="submit" class="btn btn-success">Search</button>
+			</form>
+           <!--   <div>
+                <a href="#" class="text-dark">Account</a> |
+                <a href="#" class="text-dark">Wishlist</a> |
+                <a href="#" class="text-dark">Cart ($0.00)</a>
+            </div>-->
+        </div>
+    </header>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+           <!--  <a class="navbar-brand" href="#">PharmaCare</a>-->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Medicine</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="MedicineListUserServlet">View Medicines</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Cart</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="cart.html">View Cart</a></li>
+                            <li><a class="dropdown-item" href="CheckoutServlet">Checkout</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Orders</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="OrderHistoryServlet">Order History</a></li>
+                            <li><a class="dropdown-item" href="TrackOrderServlet">Track Order</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Profile</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="EditProfile.html">Edit Profile</a></li>
+                            <li><a class="dropdown-item" href="ProfileServlet">View Profile</a></li>
+                            <li><a class="dropdown-item" href="ChangePassword.html">Change Password</a></li>
+                            <li><a class="dropdown-item" href="LogoutServlet">Logout</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <h2>Welcome to PharmaCare</h2>
+        <p>Your trusted online pharmacy for all your medical needs.</p>
+        <a href="ShopNowServlet" class="btn btn-light">Shop Now</a>
+    </section>
+
+    <!-- Featured Product -->
+   <!-- <section class="container mt-4">
+        <div class="row">
+            <div class="col-md-8">
+                <h1>Sun Protection Cream SPF50</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed diam nonumy eirmod tempor invidunt.</p>
+                <button class="btn btn-success">Buy Now</button>
+            </div>
+            <div class="col-md-4">
+                <img src="sunscreen.jpg" alt="Sun Protection Cream" class="img-fluid">
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Features Section -->
+    <section class="feature-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h4>Wide Range of Medicines</h4>
+                    <p>Find medicines by name, category, and symptoms.</p>
+                </div>
+                <div class="col-md-4">
+                    <h4>Easy & Secure Payment</h4>
+                    <p>Choose from Cash on Delivery or Online Payment.</p>
+                </div>
+                <div class="col-md-4">
+                    <h4>Track Your Orders</h4>
+                    <p>Get real-time updates on your order status.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-light p-3 mt-4">
+        <div class="container text-center">
+            <p>&copy; 2025 PharmaCare. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

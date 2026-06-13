@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forgot Password</title>
+    <link rel="stylesheet" href="loginform.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-form">
+            <h2 class="title">Forgot Password</h2>
+            <form action="ForgotPasswordServlet" method="post">
+                <label>Enter your username or email:</label>
+                <input type="text" class="form-control" name="identifier" placeholder="Username or Email" required>
+                <button type="submit" class="btn-primary">Submit</button>
+                <div class="forgot-container">
+                    <p>Remembered your password? <a href="login.html" class="signup-link">Back to Login</a></p>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
